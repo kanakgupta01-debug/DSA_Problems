@@ -1,0 +1,11 @@
+class Solution {
+public:
+    int getMoneyAmount(int n) {
+        vector<vector<int>> dp(n+2,vector<int>(n+2,0));
+        for(int len=2;len<=n;++len) for(int l=1;l+len-1<=n;++l) {
+            int r=l+len-1; dp[l][r]=INT_MAX;
+            for(int g=l;g<=r;++g) dp[l][r]=min(dp[l][r],g+max(dp[l][g-1],dp[g+1][r]));
+        }
+        return dp[1][n];
+    }
+};
