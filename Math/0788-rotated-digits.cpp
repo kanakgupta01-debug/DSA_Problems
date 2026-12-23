@@ -1,0 +1,1 @@
+class Solution { public: int rotatedDigits(int n){int ans=0;for(int x=1;x<=n;x++){int v=x;bool ok=true,changed=false;while(v){int d=v%10;if(d==3||d==4||d==7){ok=false;break;}if(d==2||d==5||d==6||d==9)changed=true;v/=10;}if(ok&&changed)ans++;}return ans;} };
