@@ -1,0 +1,1 @@
+class Solution { public: int numRabbits(vector<int>& answers){unordered_map<int,int>f;for(int x:answers)f[x]++;int ans=0;for(auto [x,c]:f){int g=x+1;ans+=((c+g-1)/g)*g;}return ans;} };
