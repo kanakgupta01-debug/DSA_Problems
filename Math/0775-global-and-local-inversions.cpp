@@ -1,0 +1,1 @@
+class Solution { public: bool isIdealPermutation(vector<int>& nums){int mn=nums.back();for(int i=(int)nums.size()-3;i>=0;i--){if(nums[i]>mn)return false;mn=min(mn,nums[i+1]);}return true;} };
