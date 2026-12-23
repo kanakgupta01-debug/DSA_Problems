@@ -1,4 +1,13 @@
 class Solution {
 public:
-    bool can AliceWin(int n) { return n>=10; }
+    bool canAliceWin(int n) {
+        int stonesToRemove=10;
+        bool aliceTurn=true;
+        while(n>=stonesToRemove) {
+            n-=stonesToRemove;
+            --stonesToRemove;
+            aliceTurn=!aliceTurn;
+        }
+        return !aliceTurn;
+    }
 };
