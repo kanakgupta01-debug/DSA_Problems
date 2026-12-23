@@ -1,0 +1,1 @@
+class Solution { public: int reachNumber(int target){long long t=llabs((long long)target),sum=0;int k=0;while(sum<t||(sum-t)%2)sum+=++k;return k;} };
