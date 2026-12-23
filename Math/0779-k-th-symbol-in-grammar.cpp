@@ -1,0 +1,1 @@
+class Solution { public: int kthGrammar(int n,int k){return __builtin_popcount((unsigned int)(k-1))&1;} };
