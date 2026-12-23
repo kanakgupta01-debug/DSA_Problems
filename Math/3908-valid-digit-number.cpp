@@ -1,8 +1,11 @@
 class Solution {
 public:
-    bool isValid(int n, int x) {
-        string s = to_string(n);
-        if (s[0] - '0' == x) return false;
-        return s.find(char('0' + x)) != string::npos;
+    bool validDigit(int n, int x) {
+        bool hasX = false;
+        while (n > 9) {
+            if (n % 10 == x) hasX = true;
+            n /= 10;
+        }
+        return hasX && n != x;
     }
 };
