@@ -1,0 +1,1 @@
+class Solution { public: vector<int> constructArray(int n,int k){vector<int>a;int l=1,r=n;while(l<=r){if(k>1){if(k%2)a.push_back(l++);else a.push_back(r--);k--;}else a.push_back(l++);}return a;} };
