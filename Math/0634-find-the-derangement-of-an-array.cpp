@@ -1,0 +1,1 @@
+class Solution { public: int findDerangement(int n){const long long M=1000000007;if(n==1)return 0;long long a=1,b=0;for(int i=2;i<=n;i++){long long c=(i-1LL)*(a+b)%M;a=b;b=c;}return b;} };
